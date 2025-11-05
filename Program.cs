@@ -33,7 +33,7 @@ namespace LinqProgram
 
       var groupBy = digimons.GroupBy(d => d.Attribute)
                             .ToList();//with ToList() the query is executed immediately, the data is actually stored in memory as a List<T> and yuo can loop through it as many times as you like without rerunning the LINQ.so basicaly it  forces the LINQ query to run immediately and gives you a real list you can reuse and the newly created generic list lets you use methods like .Count, .ADd, .Remove and others that i do not remember.
-      Console.WriteLine(groupBy.Count);
+      Console.WriteLine($"WE have {groupBy.Count} in digimonList.csv file.");
       foreach (var group in groupBy)
         Console.WriteLine($"we have {group.Key} groups in Digimon universe");
       /*
